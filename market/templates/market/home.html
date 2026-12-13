@@ -1,0 +1,35 @@
+{% extends "market/base.html" %}
+{% load static %}
+
+{% block content %}
+
+    <section class="home-hero bg-body rounded-3 overflow-hidden mb-5">
+        <div class="row g-0 align-items-center">
+            <div class="col-md-7 p-4 p-lg-5">
+                <h1 class="display-5 mb-3">Find Your Next Fountain Pen.</h1>
+                <p class="lead">A Marketplace for Fountain Pen Enthusiasts.</p>
+                <p class="text-body-secondary mb-4">Find pens by brand, nib size and price. Read condition details and save favourites. Choose which pens to inspect at checkout for €{{ inspection_price|floatformat:0 }} per pen.</p>
+                <a class="btn btn-primary px-4" href="{% url 'catalogue' %}">Browse Pens</a>
+            </div>
+            <div class="col-md-5">
+                <img
+                    src="{% static 'market/hero-pen.webp' %}"
+                    class="hero-image"
+                    alt="Brown fountain pen and cap on lined paper with burgundy ink samples"
+                    width="1200"
+                    height="900"
+                    fetchpriority="high"
+                >
+            </div>
+        </div>
+    </section>
+    <h2 class="h4 mb-3">
+        {% if personalized %}
+            Recommended for You
+        {% else %}
+            Explore the Marketplace
+        {% endif %}
+    </h2>
+    {% include "market/cards.html" %}
+
+{% endblock %}

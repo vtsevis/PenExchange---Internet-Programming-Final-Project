@@ -1,0 +1,93 @@
+{% extends "market/base.html" %}
+
+{% block title %}Payment | PenExchange{% endblock %}
+
+{% block content %}
+    <h1>Payment and Billing</h1>
+    <p>Step 2 of 2: Review your billing details and total, then place your order.</p>
+    <div class="row g-4">
+        <form method="post" autocomplete="off" class="col-lg-7">
+            <section class="card mb-4">
+                <div class="card-body">
+                    <h2 class="h4">Billing Address</h2>
+                    <div class="form-check mb-3">
+                        <input
+                            class="form-check-input"
+                            type="checkbox"
+                            id="same-as-shipping"
+                            name="same_as_shipping"
+                            value="on"
+                            aria-controls="billing-fields"
+                            {% if same_as_shipping %}checked{% endif %}
+                        >
+                        <label
+                            class="form-check-label"
+                            for="same-as-shipping"
+                        >Billing Address Is the Same as Shipping Address</label>
+                    </div>
+                    <div id="shipping-summary">
+                        <address>
+                            {{ billing.full_name }}
+                            <br>
+                            {{ billing.shipping_address|linebreaksbr }}
+                            <br>
+                            {{ billing.city }}, {{ billing.postal_code }}
+                            <br>
+                            {{ billing.country }}
+                            <br>
+                            {{ billing.email }}
+                        </address>
+                        <a href="{% url 'checkout' %}">Edit Shipping Details</a>
+                    </div>
+                    <fieldset id="billing-fields">
+                        <legend class="h6">Separate Billing Address</legend>
+                        <p class="text-muted">All billing fields are required when using a different address.</p>
+                        <div class="row">
+                            {% include "market/fields.html" with form=billing_form field_class="col-md-6 mb-3" %}
+                        </div>
+                    </fieldset>
+                </div>
+            </section>
+            <section class="card">
+                <div class="card-body">
+                    <h2 class="h4">Card Details</h2>
+                    <p class="alert alert-info">This is a demo. Do not enter real information.</p>
+                    {% csrf_token %}
+                    <input type="hidden" name="checkout_key" value="{{ checkout_key }}">
+                    <div class="row">
+                        {% include "market/fields.html" with field_class="col-md-6 mb-3" %}
+                    </div>
+                    <button
+                        class="btn btn-primary"
+                        type="submit"
+                    >Place Order — €{{ grand_total }}</button>
+                </div>
+            </section>
+        </form>
+        <div class="col-lg-5">
+            <section class="card">
+                <div class="card-body">
+                    <h2 class="h4">Order Summary</h2>
+                    <ul class="list-group list-group-flush mb-3">
+                        {% for line in lines %}
+                            <li class="list-group-item px-0">
+                                {{ line.item.title }} × {{ line.quantity }} — €{{ line.subtotal }}
+                                {% if line.item_id|stringformat:"s" in selected %}
+                                    <div class="small text-muted">Inspection: €{{ inspection_price }} × {{ line.quantity }}</div>
+                                {% endif %}
+                            </li>
+                        {% endfor %}
+                    </ul>
+                    <p>Listings: €{{ total }}</p>
+                    <p>Inspection Fee (€{{ inspection_price }} per Selected Pen): €{{ inspection_fee }}</p>
+                    <h3 class="h6">Shipping — Once per Seller</h3>
+                    {% for quote in shipping_quotes %}
+                        <p class="small">{{ quote.seller }} · {{ quote.city }}, {{ quote.country }}: €{{ quote.fee }}</p>
+                    {% endfor %}
+                    <p>Shipping: €{{ shipping_fee }}</p>
+                    <p class="fw-bold mb-0">Total: €{{ grand_total }}</p>
+                </div>
+            </section>
+        </div>
+    </div>
+{% endblock %}

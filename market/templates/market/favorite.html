@@ -1,0 +1,28 @@
+{% if user.is_authenticated %}
+    <form
+        method="post"
+        action="{% url 'favorite' item.pk %}"
+        data-favorite-form
+        data-login-url="{% url 'login' %}?next={{ request.get_full_path|urlencode }}"
+    >
+        {% csrf_token %}
+        <button
+            type="submit"
+            class="favorite-heart btn btn-light text-danger-emphasis rounded-circle shadow-sm fs-4 p-0"
+            data-bs-theme="light"
+            aria-label="Favourite {{ item.title }}"
+            aria-pressed="{% if item.pk in favorite_ids %}true{% else %}false{% endif %}"
+            title="{% if item.pk in favorite_ids %}Remove Favourite{% else %}Save Favourite{% endif %}"
+        >
+            <span aria-hidden="true">{% if item.pk in favorite_ids %}♥{% else %}♡{% endif %}</span>
+        </button>
+    </form>
+{% else %}
+    <a
+        class="favorite-heart btn btn-light text-danger-emphasis rounded-circle shadow-sm fs-4 p-0"
+        data-bs-theme="light"
+        href="{% url 'login' %}?next={{ request.get_full_path|urlencode }}"
+        aria-label="Log In to Save {{ item.title }}"
+        title="Log In to Save Favourite"
+    ><span aria-hidden="true">♡</span></a>
+{% endif %}

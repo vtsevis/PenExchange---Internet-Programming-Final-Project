@@ -1,0 +1,10 @@
+Django==5.2.20
+asgiref==3.13.0
+sqlparse==0.6.1
+tzdata==2026.6
+# Browser libraries are vendored, not Python packages:
+# Bootstrap 5.3.8 (CSS and bundle JS), Chart.js 4.5.1.
+# Chart.js includes @kurkle/color 0.3.4 as its browser colour dependency.
+# Bootstrap's JavaScript bundle includes Popper.
+# Bootstrap Icons supplies the Cart3 and Person Circle SVG paths (MIT).
+# These are embedded assets, with no icon font or additional Python package.

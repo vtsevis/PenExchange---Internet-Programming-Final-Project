@@ -1,0 +1,48 @@
+{% extends "market/base.html" %}
+
+{% block title %}
+    Seller Area | PenExchange
+{% endblock %}
+
+{% block content %}
+
+    <h1>Your Listings</h1>
+    <p>Create listings and submit pen details for inspection. The buyer chooses which pens to inspect at checkout and pays €{{ inspection_price|floatformat:0 }} per pen.</p>
+    <a class="btn btn-primary mb-3" href="{% url 'seller_new' %}">Add Listing</a>
+    <div class="table-responsive bg-body border rounded-3">
+        <table class="table align-middle mb-0">
+            <thead class="table-active">
+                <tr>
+                    <th scope="col">Pen</th>
+                    <th scope="col">Price</th>
+                    <th scope="col">Stock</th>
+                    <th scope="col">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                {% for item in items %}
+                    <tr>
+                        <td>
+                            {{ item.title }}
+                            {% if not item.is_active %}
+                                (Inactive)
+                            {% endif %}
+                        </td><td>€{{ item.price }}</td><td>{{ item.stock }}</td><td><a
+                            class="btn btn-outline-primary btn-sm"
+                            href="{% url 'seller_edit' item.pk %}"
+                        >Edit</a> <a
+                            class="btn btn-outline-secondary btn-sm"
+                            href="{% url 'inspection_request' item.pk %}"
+                        >Inspection Request — €{{ inspection_price|floatformat:0 }} per Pen at Checkout</a></td></tr>
+                {% empty %}
+                    <tr>
+                        <td colspan="4">No listings yet.</td>
+                    </tr>
+                {% endfor %}
+
+            </tbody>
+        </table>
+    </div>
+
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "market/base.html" %}
+
+{% block title %}
+    Access Denied | PenExchange
+{% endblock %}
+
+{% block content %}
+    <h1>Access Denied</h1><p>Your account cannot open this page.</p><a
+        class="btn btn-primary"
+        href="{% url 'home' %}"
+    >Return Home</a>
+{% endblock %}

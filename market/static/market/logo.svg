@@ -1,0 +1,22 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 64 64"
+    role="img"
+    aria-labelledby="logo-title"
+>
+    <title id="logo-title">PenExchange</title>
+    <rect width="64" height="64" rx="14" fill="#17324d" />
+    <rect
+        x="2" y="2" width="60" height="60" rx="12"
+        fill="none" stroke="#b99254" stroke-opacity="0.6"
+    />
+    <path d="M22 12h20l7 20-17 22-17-22z" fill="#b99254" />
+    <path d="M22 12h10v42L15 32z" fill="#d7b16d" />
+    <path
+        d="M24 18h16M22 25l-2 7 8 11M42 25l2 7-8 11"
+        fill="none" stroke="#17324d" stroke-width="1.5"
+        stroke-linecap="round" stroke-opacity="0.65"
+    />
+    <circle cx="32" cy="31" r="3.5" fill="#17324d" />
+    <path d="M32 34.5V54" stroke="#17324d" stroke-width="2" />
+</svg>

@@ -1,0 +1,12 @@
+{% extends "market/base.html" %}
+
+{% block title %}
+    Something Went Wrong | PenExchange
+{% endblock %}
+
+{% block content %}
+    <h1>Something Went Wrong</h1><p>Please try again later.</p><a
+        class="btn btn-primary"
+        href="{% url 'home' %}"
+    >Return Home</a>
+{% endblock %}

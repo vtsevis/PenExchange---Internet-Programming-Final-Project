@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3*
+.env
+.env.*
+!.env.example
+media/
+staticfiles/
+submission/
+URLs.txt
+*.zip
+.penexchange-secret

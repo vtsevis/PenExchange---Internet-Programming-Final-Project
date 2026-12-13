@@ -1,0 +1,87 @@
+{% extends "market/base.html" %}
+
+{% block title %}
+    Cart | PenExchange
+{% endblock %}
+
+{% block content %}
+
+    <h1>Your Cart</h1>
+
+    {% if lines %}
+
+        <div
+            class="table-responsive position-relative bg-body border rounded-3 mb-3"
+        >
+            <table class="table align-middle mb-0">
+                <thead class="table-active">
+                    <tr>
+                        <th scope="col">Pen</th>
+                        <th scope="col">Price</th>
+                        <th scope="col">Quantity</th>
+                        <th scope="col">Subtotal</th>
+                        <th scope="col">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                    {% for line in lines %}
+
+                        <tr>
+                            <td><a href="{% url 'item' line.item.pk %}">{{ line.item.title }}</a>
+                                {% if not line.item.is_active %}
+                                    <span class="d-block text-danger-emphasis">Unavailable</span>
+                                {% endif %}
+                            </td>
+                            <td>€{{ line.item.price }}</td>
+                            <td><form
+                                method="post"
+                                action="{% url 'cart_update' line.pk %}"
+                                class="d-flex gap-2"
+                            >{% csrf_token %}<label class="visually-hidden" for="quantity-{{ line.pk }}">Quantity for {{ line.item.title }}</label><input
+                                class="form-control"
+                                id="quantity-{{ line.pk }}"
+                                name="quantity"
+                                type="number"
+                                inputmode="numeric"
+                                step="1"
+                                min="0"
+                                max="{% if line.item.stock < 99 %}{{ line.item.stock }}{% else %}99{% endif %}"
+                                value="{{ line.quantity }}"
+                                required
+                            ><button class="btn btn-outline-primary" type="submit">Update</button></form></td>
+                            <td>€{{ line.subtotal }}</td>
+                            <td>
+                                <form method="post" action="{% url 'cart_update' line.pk %}">
+                                    {% csrf_token %}
+                                    <input type="hidden" name="quantity" value="0">
+                                    <button
+                                        class="btn btn-outline-danger btn-sm"
+                                        type="submit"
+                                        aria-label="Remove {{ line.item.title }}"
+                                    >
+                                        Remove
+                                    </button>
+                                </form>
+                            </td>
+                        </tr>
+
+                    {% endfor %}
+
+                </tbody>
+            </table>
+        </div>
+        <p class="fs-4">Total: €{{ total }}</p>
+        <div class="d-flex flex-wrap gap-2">
+            <a class="btn btn-primary" href="{% url 'checkout' %}">Continue to Checkout</a>
+            <a class="btn btn-outline-secondary" href="{% url 'catalogue' %}">Continue Shopping</a>
+        </div>
+
+    {% else %}
+        <p>Your cart is empty.</p><a
+            class="btn btn-primary"
+            href="{% url 'catalogue' %}"
+        >Browse Pens</a>
+    {% endif %}
+
+{% endblock %}

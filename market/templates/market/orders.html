@@ -1,0 +1,43 @@
+{% extends "market/base.html" %}
+
+{% block title %}
+    Order History | PenExchange
+{% endblock %}
+
+{% block content %}
+
+    <h1>Your Orders</h1>
+    <p>View your previous purchases.</p>
+    <div class="table-responsive">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th scope="col">Order</th>
+                    <th scope="col">Date &amp; Time</th>
+                    <th scope="col">Total</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                {% for order in orders %}
+                    <tr>
+                        <td><a href="{% url 'order' order.pk %}">#{{ order.pk }}</a></td>
+                        <td>
+                            <time
+                                data-local-time
+                                datetime="{{ order.created_at|date:'c' }}"
+                            >{{ order.created_at|date:'j M Y, H:i' }} UTC</time>
+                        </td>
+                        <td>€{{ order.total }}</td>
+                    </tr>
+                {% empty %}
+                    <tr>
+                        <td colspan="3">No orders yet.</td>
+                    </tr>
+                {% endfor %}
+
+            </tbody>
+        </table>
+    </div>
+
+{% endblock %}

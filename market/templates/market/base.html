@@ -1,0 +1,182 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta
+            name="description"
+            content="PenExchange: browse, save and buy fountain pens from fellow enthusiasts."
+        >
+        <title>
+            {% block title %}
+                PenExchange
+            {% endblock %}
+        </title>
+        <link
+            rel="icon"
+            type="image/svg+xml"
+            href="{% static 'market/logo.svg' %}?v=2"
+        >
+        <script src="{% static 'market/theme.js' %}"></script>
+        <link href="{% static 'vendor/bootstrap.css' %}" rel="stylesheet">
+        <link href="{% static 'market/style.css' %}?v=8" rel="stylesheet">
+        <script src="{% static 'vendor/bootstrap.bundle.js' %}" defer></script>
+        <script src="{% static 'market/app.js' %}?v=6" defer></script>
+
+        {% block scripts %}{% endblock %}
+
+    </head>
+    <body
+        class="bg-body-tertiary d-flex flex-column min-vh-100"
+        data-login-url="{% url 'login' %}?next={{ request.get_full_path|urlencode }}"
+    >
+        <a class="visually-hidden-focusable p-3" href="#main">Skip to Content</a>
+        <nav
+            class="navbar navbar-expand-xl navbar-dark site-header shadow-sm py-3"
+            aria-label="Main Navigation"
+        >
+            <div class="container">
+                <a
+                    class="navbar-brand d-inline-flex align-items-center gap-2 fs-4 fw-semibold me-2"
+                    href="{% url 'home' %}"
+                >
+                    <img
+                        src="{% static 'market/logo.svg' %}?v=2"
+                        alt=""
+                        width="36"
+                        height="36"
+                    >
+                    PenExchange
+                </a>
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navigation"
+                    aria-controls="navigation"
+                    aria-expanded="false"
+                    aria-label="Toggle Navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navigation">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item"><a
+                            class="nav-link"
+                            href="{% url 'catalogue' %}"
+                        >Marketplace</a></li>
+
+                        {% if user.is_authenticated %}
+
+                            <li class="nav-item"><a
+                                class="nav-link"
+                                href="{% url 'dashboard' %}"
+                            >Dashboard</a></li>
+                            <li class="nav-item"><a
+                                class="nav-link"
+                                href="{% url 'orders' %}"
+                            >Orders</a></li>
+
+                            <li class="nav-item"><a
+                                class="nav-link"
+                                href="{% url 'seller' %}"
+                            >Seller Area</a></li>
+
+                            {% if is_manager %}
+                                <li class="nav-item"><a
+                                    class="nav-link"
+                                    href="{% url 'manage' %}"
+                                >Administration</a></li>
+                            {% endif %}
+
+                        {% endif %}
+
+                    </ul>
+                    <div class="d-flex flex-wrap align-items-center gap-2 py-2">
+                        <div class="form-check form-switch mb-0 me-2 text-white">
+                            <input
+                                class="form-check-input"
+                                type="checkbox"
+                                role="switch"
+                                id="theme-toggle"
+                            >
+                            <label
+                                class="form-check-label mb-0"
+                                for="theme-toggle"
+                            >Dark Mode</label>
+                        </div>
+
+                        {% if user.is_authenticated %}
+
+                            <a
+                                class="btn btn-outline-light btn-sm d-inline-flex align-items-center gap-1"
+                                href="{% url 'cart' %}"
+                                aria-label="Cart ({{ cart_count|default:0 }})"
+                                title="Cart"
+                            >
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="20"
+                                    height="20"
+                                    fill="currentColor"
+                                    viewBox="0 0 16 16"
+                                    aria-hidden="true"
+                                >
+                                    <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l.84 4.479 9.144-.459L13.89 4zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2" />
+                                </svg>
+                                <span aria-hidden="true">({{ cart_count|default:0 }})</span>
+                            </a>
+                            <a
+                                class="btn btn-outline-light btn-sm"
+                                href="{% url 'profile' %}"
+                                aria-label="Profile"
+                                title="Profile"
+                            >
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="20"
+                                    height="20"
+                                    fill="currentColor"
+                                    viewBox="0 0 16 16"
+                                    aria-hidden="true"
+                                >
+                                    <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0" />
+                                    <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1" />
+                                </svg>
+                            </a>
+                            <form action="{% url 'logout' %}" method="post">{% csrf_token %}<button class="btn btn-light btn-sm" type="submit">Log Out</button></form>
+
+                        {% else %}
+
+                            <a
+                                class="btn btn-outline-light btn-sm"
+                                href="{% url 'login' %}"
+                            >Log In</a>
+                            <a class="btn btn-light btn-sm" href="{% url 'signup' %}">Register</a>
+
+                        {% endif %}
+
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <main class="container py-4 py-lg-5 flex-grow-1" id="main">
+
+            {% for message in messages %}
+                <div class="alert alert-info" role="status">{{ message }}</div>
+            {% endfor %}
+
+            {% block content %}{% endblock %}
+
+        </main>
+        <footer class="bg-body border-top py-4 mt-4 text-body-secondary">
+            <div class="container">
+                <p class="mb-1">PenExchange — A Marketplace for Fountain Pen Enthusiasts.</p>
+                <small>Find Your Next Fountain Pen.</small>
+                <p class="small mt-2 mb-0">Used-item prices are final; no VAT is added at checkout.</p>
+                <p class="small mt-2 mb-0">Any import duties, taxes or customs clearance fees are the buyer’s responsibility and are not included in shipping charges.</p>
+            </div>
+        </footer>
+    </body>
+</html>

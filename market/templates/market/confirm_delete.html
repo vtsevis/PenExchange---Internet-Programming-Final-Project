@@ -1,0 +1,17 @@
+{% extends "market/base.html" %}
+
+{% block title %}
+    {{ title }} | PenExchange
+{% endblock %}
+
+{% block content %}
+
+    <h1 class="h2">{{ title }}</h1>
+    <p>Delete {{ obj }}?</p>
+    <form method="post" class="d-flex flex-wrap gap-2">
+        {% csrf_token %}
+        <button class="btn btn-danger" type="submit">Delete</button>
+        <a class="btn btn-outline-secondary" href="{{ back_url }}">Cancel</a>
+    </form>
+
+{% endblock %}

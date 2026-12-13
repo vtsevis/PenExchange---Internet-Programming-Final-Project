@@ -1,0 +1,287 @@
+{% extends "market/base.html" %}
+
+{% block title %}
+    {{ item.title }} | PenExchange
+{% endblock %}
+
+{% block content %}
+
+    <a href="{% url 'catalogue' %}">Back to Marketplace</a>
+    <div class="row g-4 my-1">
+        <div class="col-md-5">
+            {% if item.image %}
+                <button
+                    type="button"
+                    class="btn btn-light p-0 w-100"
+                    data-bs-toggle="modal"
+                    data-bs-target="#image-modal"
+                    aria-label="View Photo of {{ item.title }}"
+                >
+                    <img
+                        src="{{ item.image_url }}"
+                        class="img-fluid rounded-3 bg-body shadow-sm detail-image"
+                        alt="{{ item.title }}"
+                        width="500"
+                        height="500"
+                    >
+                </button>
+                <p class="small text-body-secondary mt-2">Click Photo to Enlarge</p>
+                <div
+                    class="modal fade"
+                    id="image-modal"
+                    tabindex="-1"
+                    aria-labelledby="image-title"
+                    aria-hidden="true"
+                >
+                    <div class="modal-dialog modal-fullscreen">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h2 class="modal-title fs-5" id="image-title">{{ item.title }}</h2>
+                                <button
+                                    type="button"
+                                    class="btn-close"
+                                    data-bs-dismiss="modal"
+                                    aria-label="Close"
+                                ></button>
+                            </div>
+                            <div class="modal-body d-flex flex-column overflow-hidden">
+                                <div class="image-viewer">
+                                    <img
+                                        src="{{ item.image_url }}"
+                                        alt="{{ item.title }}"
+                                        draggable="false"
+                                    >
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            {% else %}
+                <div
+                    class="pen-image bg-body rounded-3 d-flex align-items-center justify-content-center text-body-secondary"
+                >
+                    Photo Not Supplied
+                </div>
+            {% endif %}
+
+        </div>
+        <div class="col-md-7 text-break">
+            <h1>{{ item.title }}</h1>
+            <p class="fs-3 fw-semibold text-primary-emphasis">€{{ item.price }}</p>
+            <dl class="row">
+                <dt class="col-sm-4">Seller</dt>
+                <dd class="col-sm-8">
+                    {{ item.seller.username }}
+                    {% if item.seller_id %}
+                        <a
+                            class="d-block"
+                            href="{% url 'catalogue' %}?seller={{ item.seller_id }}"
+                        >View Seller’s Other Pens</a>
+                    {% endif %}
+                </dd>
+                <dt class="col-sm-4">Brand / Model</dt>
+                <dd class="col-sm-8">{{ item.brand }} / {{ item.model_name }}</dd>
+                <dt class="col-sm-4">Seller Location</dt>
+                <dd class="col-sm-8">
+                    {% if item.seller.profile.city %}
+                        {{ item.seller.profile.city }}, {{ item.seller.profile.country }}
+                    {% else %}
+                        Not Set
+                    {% endif %}
+                </dd>
+                <dt class="col-sm-4">Category</dt>
+                <dd class="col-sm-8">
+                    {{ item.category }}
+                </dd>
+                <dt class="col-sm-4">Nib</dt>
+                <dd class="col-sm-8">
+                    {{ item.get_nib_size_display }}
+                </dd>
+                <dt class="col-sm-4">Condition</dt>
+                <dd class="col-sm-8">
+                    {{ item.get_condition_display|default:item.condition }}
+                </dd>
+                <dt class="col-sm-4">Filling System</dt>
+                <dd class="col-sm-8">
+                    {{ item.filling_system }}
+                </dd>
+                <dt class="col-sm-4">Limited Edition</dt>
+                <dd class="col-sm-8">
+                    {{ item.limited_edition|yesno:"Yes,No" }}
+                </dd>
+                {% if item.limited_edition %}
+                    <dt class="col-sm-4">Limited Edition Serial</dt>
+                    <dd class="col-sm-8">
+                        {{ item.limited_edition_serial|default:"Not Specified" }}
+                    </dd>
+                {% endif %}
+                <dt class="col-sm-4">Available</dt>
+                <dd class="col-sm-8">
+                    {{ item.stock }}
+                </dd>
+            </dl>
+            <p>{{ item.description|linebreaksbr }}</p>
+
+            {% if user.is_authenticated %}
+
+                <div class="d-flex align-items-end gap-2 mb-3 bg-body border rounded-3 p-3">
+                    {% if item.stock > 0 and item.is_active %}
+
+                        <form
+                            method="post"
+                            action="{% url 'cart_add' item.pk %}"
+                            class="d-flex flex-column flex-sm-row align-items-start align-items-sm-end gap-2"
+                        >
+                            {% csrf_token %}
+                            <div>
+                                <label for="quantity" class="form-label">Quantity</label><input
+                                    class="form-control"
+                                    id="quantity"
+                                    name="quantity"
+                                    type="number"
+                                    inputmode="numeric"
+                                    step="1"
+                                    value="1"
+                                    min="1"
+                                    max="{% if item.stock < 99 %}{{ item.stock }}{% else %}99{% endif %}"
+                                    required
+                                >
+                            </div>
+                            <button
+                                class="btn btn-primary text-nowrap"
+                                type="submit"
+                            >Add to Cart</button>
+                        </form>
+
+                    {% else %}
+                        <p class="alert alert-secondary mb-0">Currently unavailable.</p>
+                    {% endif %}
+
+                    {% include "market/favorite.html" %}
+                </div>
+
+            {% else %}
+                <a
+                    class="btn btn-primary"
+                    href="{% url 'login' %}?next={{ request.path|urlencode }}"
+                >Log In to Buy, Save or Review</a>
+            {% endif %}
+
+        </div>
+    </div>
+    <section class="bg-body border rounded-3 shadow-sm p-4 mt-4">
+        <h2 class="h4">Inspection Record</h2>
+        <p>View the latest inspection findings for this pen. At checkout, choose which pens to inspect before dispatch for €{{ inspection_price|floatformat:0 }} per pen.</p>
+
+        {% if inspection %}
+
+            <dl class="row">
+                <dt class="col-sm-3">Outcome</dt>
+                <dd class="col-sm-9">
+                    {{ inspection.get_status_display|default:inspection.status }}
+                </dd>
+                <dt class="col-sm-3">Inspection Date</dt>
+                <dd class="col-sm-9">
+                    {{ inspection.inspected_on|date:'j M Y'|default:'Not Inspected' }}
+                </dd>
+                <dt class="col-sm-3">Details Submitted</dt>
+                <dd class="col-sm-9">
+                    {{ inspection.submitted_details|linebreaksbr }}
+                </dd>
+                <dt class="col-sm-3">Findings / Repairs</dt>
+                <dd class="col-sm-9">
+                    {{ inspection.findings|default:'Awaiting review.'|linebreaksbr }}
+                </dd>
+            </dl>
+
+        {% else %}
+            <p>No inspection has been requested.</p>
+        {% endif %}
+
+    </section>
+    <section class="bg-body border rounded-3 shadow-sm p-4 mt-4">
+        <h2 class="h4">Reviews</h2>
+        <p>Average: <span id="rating-average">{{ average|default:0|floatformat:1 }}</span>/5 (<span id="rating-count">{{ rating_count|default:0 }}</span> reviews)</p>
+
+        {% if user.is_authenticated %}
+
+            <form
+                method="post"
+                action="{% url 'review' item.pk %}"
+                data-review-form
+                data-url="{% url 'review' item.pk %}"
+                class="row g-3 mb-3"
+            >
+                {% csrf_token %}
+                <div class="col-sm-3">
+                    <label class="form-label" for="rating">Your Rating</label><select
+                        class="form-select"
+                        name="rating"
+                        id="rating"
+                        required
+                    >
+                        <option value="">Choose</option>
+                        <option
+                            value="1"
+                            {% if review.rating == 1 %}selected{% endif %}
+                        >1 / 5</option>
+                        <option
+                            value="2"
+                            {% if review.rating == 2 %}selected{% endif %}
+                        >2 / 5</option>
+                        <option
+                            value="3"
+                            {% if review.rating == 3 %}selected{% endif %}
+                        >3 / 5</option>
+                        <option
+                            value="4"
+                            {% if review.rating == 4 %}selected{% endif %}
+                        >4 / 5</option>
+                        <option
+                            value="5"
+                            {% if review.rating == 5 %}selected{% endif %}
+                        >5 / 5</option>
+                    </select>
+                </div>
+                <div class="col-sm-9">
+                    <label class="form-label" for="comment">Your Review</label><textarea
+                        class="form-control"
+                        name="comment"
+                        id="comment"
+                        rows="2"
+                        maxlength="1000"
+                    >{{ review.comment }}</textarea>
+                </div>
+                <div class="col-12">
+                    <button class="btn btn-primary" type="submit">Save Review</button>
+                    <span class="ms-2" id="review-status" role="status"></span>
+                </div>
+            </form>
+            <article
+                class="border rounded p-3 mb-3 {% if not review %}d-none{% endif %}"
+                id="my-review"
+            >
+                <h3 class="h6">Your Review: <span id="my-rating">{{ review.rating }}</span>/5</h3>
+                <p class="mb-0" id="my-comment">{{ review.comment }}</p>
+            </article>
+
+        {% endif %}
+
+        {% for r in reviews %}
+
+            {% if r.user_id != user.id %}
+                <article class="border rounded p-3 mb-2">
+                    <h3 class="h6">{{ r.user.username }}: {{ r.rating }}/5</h3>
+                    <p class="mb-0">{{ r.comment }}</p>
+                </article>
+            {% endif %}
+
+        {% endfor %}
+
+    </section>
+
+    {% if recommendations %}
+        <section class="border-top pt-4 mt-4"><h2 class="h4 mb-3">Other Pens You May Like</h2>{% include "market/cards.html" with items=recommendations %}</section>
+    {% endif %}
+
+{% endblock %}

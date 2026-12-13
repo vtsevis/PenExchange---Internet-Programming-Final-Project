@@ -1,0 +1,22 @@
+{% extends "market/base.html" %}
+
+{% block title %}
+    Administration | PenExchange
+{% endblock %}
+
+{% block content %}
+
+    <h1>Administration</h1>
+    <div class="list-group shadow-sm my-4">
+        {% for section in sections %}
+            <a
+                class="list-group-item list-group-item-action"
+                href="{% url 'manage_list' section.kind %}"
+            >{{ section.title }} ({{ section.count }})</a>
+        {% endfor %}
+    </div>
+    {% if is_admin %}
+        <a class="btn btn-primary" href="{% url 'analytics' %}">Business Analytics</a>
+    {% endif %}
+
+{% endblock %}

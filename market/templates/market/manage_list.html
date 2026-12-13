@@ -1,0 +1,61 @@
+{% extends "market/base.html" %}
+
+{% block title %}
+    {{ title }} | PenExchange
+{% endblock %}
+
+{% block content %}
+
+    <a href="{% url 'manage' %}">Back to Administration</a>
+    <h1 class="mt-3">{{ title }}</h1>
+
+    {% if allow_add %}
+        <a class="btn btn-primary mb-3" href="{% url 'manage_new' kind %}">Add {{ singular_title }}</a>
+    {% endif %}
+
+    <div class="table-responsive">
+        <table class="table align-middle">
+            <thead>
+                <tr>
+                    <th scope="col">Name</th>
+                    <th scope="col">Details</th>
+                    <th scope="col">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                {% for row in rows %}
+                    <tr>
+                        <td>{{ row.label }}</td>
+                        <td>
+                            {{ row.detail }}
+                            {% if kind == "groups" and row.editable %}
+                                <span class="badge text-bg-secondary d-block mt-2 text-wrap">{{ row.permission_count }} Admin Panel Permission{{ row.permission_count|pluralize }}</span>
+                            {% endif %}
+                        </td>
+                        <td>
+                            {% if allow_edit and row.editable %}
+                                <a
+                                    class="btn btn-outline-primary btn-sm"
+                                    href="{% url 'manage_edit' kind row.pk %}"
+                                >{% if kind == "groups" %}Edit Permissions{% else %}Edit{% endif %}</a>
+                            {% endif %}
+                            {% if allow_delete %}
+                                <a
+                                    class="btn btn-outline-danger btn-sm"
+                                    href="{% url 'manage_delete' kind row.pk %}"
+                                >Delete</a>
+                            {% endif %}
+                        </td>
+                    </tr>
+                {% empty %}
+                    <tr>
+                        <td colspan="3">No records.</td>
+                    </tr>
+                {% endfor %}
+
+            </tbody>
+        </table>
+    </div>
+
+{% endblock %}
