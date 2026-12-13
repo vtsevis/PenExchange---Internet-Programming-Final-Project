@@ -1,119 +1,129 @@
 PenExchange Photo Sources
 
 hero-pen.png and hero-pen.webp | Homepage Banner
-Source: Project banner photograph supplied on 13 December 2026.
+[Homepage banner photograph of a fountain pen]. (n.d.).
+Provenance: Project banner photograph supplied on 13 December 2026.
 Variants: Original PNG (3,248,234 bytes) and 1200 x 900 WebP (80,700 bytes).
 
 Collection Listing Photos
-Source collection: Fountain_Pen_Archive_2026-12-04.pdf, pages 3-19.
+Writing instruments: An illustrated archive [Private collection archive]. (2026, December).
+Collection file: Fountain_Pen_Archive_2026-12-04.pdf, pages 3-19.
 The images are unchanged. Model-reference photographs may differ from the listed specimens; these differences and the original image credits are recorded below.
 
 dark.jpg | Visconti Homo Sapiens Dark Age | PDF page 3
-Credit: nibs-usa.com
 Reference details: Dark Age model reference. The photographed nib generation may differ.
-Source: https://nibs-usa.com/products/visconti-homo-sapiens-dark-age-fountain-pen
+Nibs USA. (n.d.). [Photograph of a Visconti Homo Sapiens Dark Age fountain pen].
+    https://nibs-usa.com/products/visconti-homo-sapiens-dark-age-fountain-pen
 
 ripple.jpg | Visconti Black Ripple | PDF page 4
-Credit: truphaeinc.com
 Reference details: Black Ripple reference example. Its serial number and nib grade differ.
-Source: https://www.truphaeinc.com/products/visconti-black-ripple-fountain-pen
+Truphae. (n.d.-b). [Photograph of a Visconti Black Ripple fountain pen].
+    https://www.truphaeinc.com/products/visconti-black-ripple-fountain-pen
 
 carbon.jpg | Visconti Carbon Dream | PDF page 5
-Credit: antiquedigger.com
 Reference details: Reference #130/993 with two-tone nib; collection specimen is #14/993, one-tone.
-Source: https://antiquedigger.com/products/visconti-limited-edition-carbon-dream-fountain-pen-never-inked-w-box
+Antique Digger. (n.d.-a). [Photograph of a Visconti Carbon Dream fountain pen with box].
+    https://antiquedigger.com/products/visconti-limited-edition-carbon-dream-fountain-pen-never-inked-w-box
 
 demo.jpg | Visconti Homo Sapiens Full Demo | PDF page 6
-Credit: fountainpen.gr
 Reference details: Full Demo reference photograph from fountainpen.gr; not the collection’s numbered specimen.
-Source: https://www.fountainpen.gr/en-gb/Writing-Instruments/fountain-pens/visconti-homo-sapiens-full-demo-limited-edition-fountain-pen-kp15-50-fph.html?search=visconti+full
+FountainPen.gr. (n.d.). [Photograph of a Visconti Homo Sapiens Full Demo fountain pen].
+    https://www.fountainpen.gr/en-gb/Writing-Instruments/fountain-pens/visconti-homo-sapiens-full-demo-limited-edition-fountain-pen-kp15-50-fph.html?search=visconti+full
 
 orion.jpg | Visconti Nebula Orion | PDF page 7
-Credit: gouletpens.com
 Reference details: Nebula Orion model reference; the resin pattern varies between specimens.
-Source: https://www.gouletpens.com/products/visconti-homo-sapiens-nebula-fountain-pen-orion-limited-edition
+Goulet Pens. (n.d.). [Photograph of a Visconti Homo Sapiens Nebula Orion fountain pen].
+    https://www.gouletpens.com/products/visconti-homo-sapiens-nebula-fountain-pen-orion-limited-edition
 
 pelikan.jpg | Pelikan M1000 Raden Black Infinity | PDF page 8
-Credit: makoba.com
 Reference details: Black Infinity model reference; collection number #164/400.
-Source: https://makoba.com/products/pelikan-m1000-fountain-pen-raden-black-infinity-limited-edition
+Makoba. (n.d.-a). [Photograph of a Pelikan M1000 Raden Black Infinity fountain pen].
+    https://makoba.com/products/pelikan-m1000-fountain-pen-raden-black-infinity-limited-edition
 
 omas.jpg | OMAS Doctor’s Pen Burgundy | PDF page 9
-Credit: Photograph supplied by the collection owner
+Provenance: Photograph supplied by the collection owner
 Reference details: Doctor’s Pen photograph supplied for this archive by the owner.
-Source: Supplied by owner
+[Photograph of an OMAS Doctor’s Pen Burgundy fountain pen]. (n.d.). Private collection.
 
 delta.jpg | Delta Papillon Red Celluloid | PDF page 10
-Credit: duran-subastas.com
 Reference details: Ruby-red celluloid reference: Durán prototype #000/100, not collection #36/100.
-Source: https://www.duran-subastas.com/en/subasta-lote/delta-papillon-ruby-red-prototipo/562-99
+Durán Subastas. (n.d.). [Photograph of a Delta Papillon Ruby Red prototype fountain pen].
+    https://www.duran-subastas.com/en/subasta-lote/delta-papillon-ruby-red-prototipo/562-99
 
 aurora.jpg | Aurora 88 Magenta Ebonite | PDF page 11
-Credit: makoba.com
 Reference details: Magenta Ebonite model reference; collection number #40/288.
-Source: https://makoba.com/products/aurora-88-ebonite-fountain-pen-magenta-ct-limited-edition
+Makoba. (n.d.-b). [Photograph of an Aurora 88 Magenta Ebonite fountain pen].
+    https://makoba.com/products/aurora-88-ebonite-fountain-pen-magenta-ct-limited-edition
 
 pilot.jpg | Pilot Custom 823 Amber | PDF page 12
-Credit: truphaeinc.com
 Reference details: Amber Custom 823 model reference; photographed nib may differ from Signature.
-Source: https://www.truphaeinc.com/products/pilot-custom-823-amber-fountain-pen
+Truphae. (n.d.-a). [Photograph of a Pilot Custom 823 Amber fountain pen].
+    https://www.truphaeinc.com/products/pilot-custom-823-amber-fountain-pen
 
 vp.jpg | Pilot Vanishing Point Raden | PDF page 13
-Credit: vecchietti.it
 Reference details: Water Surface model reference from Vecchietti.
-Source: https://www.vecchietti.it/it/pilot-capless-raden-water-surface-pilot
+Vecchietti. (n.d.). [Photograph of a Pilot Capless Raden Water Surface fountain pen].
+    https://www.vecchietti.it/it/pilot-capless-raden-water-surface-pilot
 
 mb.jpg | Montblanc Meisterstück 149 | PDF page 14
-Credit: peytonstreetpens.com
 Reference details: 1990s 149 reference with Fine nib; collection specimen is Double Broad.
-Source: https://www.peytonstreetpens.com/montblanc-meisterstuck-149-fountain-pen-1990s-basic-black-piston-fill-tri-tone-18k-fine-nib-superior-works-well.html
+Peyton Street Pens. (n.d.-a). [Photograph of a 1990s Montblanc Meisterstück 149 fountain pen with a Fine nib].
+    https://www.peytonstreetpens.com/montblanc-meisterstuck-149-fountain-pen-1990s-basic-black-piston-fill-tri-tone-18k-fine-nib-superior-works-well.html
 
 waterman.jpg | Waterman Ideal 56 | PDF page 15
-Credit: peytonstreetpens.com
 Reference details: Red ripple 56 reference. This example has a clip and cap band; the owned pen has neither.
-Source: https://www.peytonstreetpens.com/waterman-56-red-ripple-us-fine-flexible-nib-excellent-restored.html
+Peyton Street Pens. (n.d.-c). [Photograph of a Waterman 56 Red Ripple fountain pen].
+    https://www.peytonstreetpens.com/waterman-56-red-ripple-us-fine-flexible-nib-excellent-restored.html
 
 cp5.jpg | Parker / Classic Pens CP5 Modern Fishnet | PDF page 16
-Credit: peytonstreetpens.com
 Reference details: CP5 Modern reference #196/1888; collection specimen #344/1888.
-Source: https://www.peytonstreetpens.com/parker-classic-pens-cp5-limited-edition-parker-duofold-modern-fountain-pen-sterling-silver-18k-medium-italic-nib-130-500-near-mint-in-box.html
+Peyton Street Pens. (n.d.-b). [Photograph of a Parker/Classic Pens CP5 Modern fountain pen].
+    https://www.peytonstreetpens.com/parker-classic-pens-cp5-limited-edition-parker-duofold-modern-fountain-pen-sterling-silver-18k-medium-italic-nib-130-500-near-mint-in-box.html
 
 kin.jpg | Sailor King of Pen Kin no Kaze | PDF page 18
-Credit: writingculture.com
 Reference details: Kin no Kaze model reference #32/88; collection specimen #54/88. Ebonite pattern varies.
-Source: https://writingculture.com/products/king-of-pen-ripple-kin-no-kaze-ebonite-limited-edition-fountain-pen
+Writing Culture. (n.d.-a). [Photograph of a Sailor King of Pen Kin no Kaze fountain pen].
+    https://writingculture.com/products/king-of-pen-ripple-kin-no-kaze-ebonite-limited-edition-fountain-pen
 
 divina.jpg | Visconti Divina Proporzione Silver | PDF page 19
-Credit: thepleasureofwriting.com
 Reference details: Divina Proporzione Silver reference #511/1618; collection specimen #14/1618, Broad.
-Source: https://thepleasureofwriting.com/products/visconti-divina-proporzione-limited-edition-fountain-pen
+The Pleasure of Writing. (n.d.). [Photograph of a Visconti Divina Proporzione Silver fountain pen].
+    https://thepleasureofwriting.com/products/visconti-divina-proporzione-limited-edition-fountain-pen
 
 Additional Model References
 Reference date: 12 December 2026. Images retained unchanged.
 
 lamy2000.jpg | Lamy 2000
-Credit: LAMY Philippines
-Source: https://www.lamyphilippines.com/collections/frontpage/products/2000-001-fp
-Image: https://www.lamyphilippines.com/cdn/shop/products/001-v3-500then1920-lamy_001_2000_black_brushed_fountain_pen_153mm_print_1024x1024.jpg?v=1603688470
-Additional specification source: https://www.lamy.com/en-us/p/lamy-2000-fountain-pen
+LAMY Philippines. (n.d.-a). LAMY 2000 fountain pen.
+    https://www.lamyphilippines.com/collections/frontpage/products/2000-001-fp
+LAMY Philippines. (n.d.-c). [Photograph of a black LAMY 2000 fountain pen].
+    https://www.lamyphilippines.com/cdn/shop/products/001-v3-500then1920-lamy_001_2000_black_brushed_fountain_pen_153mm_print_1024x1024.jpg?v=1603688470
+LAMY. (n.d.-a). LAMY 2000 fountain pen.
+    https://www.lamy.com/en-us/p/lamy-2000-fountain-pen
 
 lamysafari.jpg | Lamy Safari
-Credit: LAMY Philippines
-Source: https://www.lamyphilippines.com/products/safari-fp
-Image: https://www.lamyphilippines.com/cdn/shop/products/019-bk-v3-500then1920_1024x1024.jpg?v=1603675135
-Additional specification source: https://www.lamyphilippines.com/products/safari-fp
+LAMY Philippines. (n.d.-b). LAMY Safari fountain pen.
+    https://www.lamyphilippines.com/products/safari-fp
+LAMY Philippines. (n.d.-d). [Photograph of a black LAMY Safari fountain pen].
+    https://www.lamyphilippines.com/cdn/shop/products/019-bk-v3-500then1920_1024x1024.jpg?v=1603675135
+LAMY Philippines. (n.d.-b). LAMY Safari fountain pen.
+    https://www.lamyphilippines.com/products/safari-fp
 
 carene.jpg | Waterman Carène
-Credit: Waterman / Newell Brands
-Source: https://www.waterman.com/pens/car%C3%A8ne/car%C3%A8ne-fountain-pen-gift-box/SAP_S0293970.html
-Image: https://s7d1.scene7.com/is/image/NewellBrands/s0293960_crn_imgps_20?hei=400&wid=400
-Additional specification source: https://www.theonlinepencompany.com/waterman-carene-fountain-pen-black-sea-gold-trim
+Waterman. (n.d.). Carène fountain pen gift box.
+    https://www.waterman.com/pens/car%C3%A8ne/car%C3%A8ne-fountain-pen-gift-box/SAP_S0293970.html
+Newell Brands. (n.d.). [Photograph of a Waterman Carène fountain pen].
+    https://s7d1.scene7.com/is/image/NewellBrands/s0293960_crn_imgps_20?hei=400&wid=400
+The Online Pen Company. (n.d.-b). Waterman Carène fountain pen: Black Sea gold trim.
+    https://www.theonlinepencompany.com/waterman-carene-fountain-pen-black-sea-gold-trim
 
 kamelot.jpg | Visconti Kamelot Ivory LE
-Credit: Aste Bolaffi / Invaluable
-Source: https://www.invaluable.com/auction-lot/visconti-camelot-ancient-ivory-in-oro-stilografic-118-c-c5a4905ab4
-Image: https://image.invaluable.com/housePhotos/Bolaffi/85/787885/H3855-L397244629.jpg
-Additional specification source: https://www.lotsearch.net/lot/visconti-camelot-ancient-white-ivory-and-18k-gold-limited-edition-38-41165146
+Aste Bolaffi. (n.d.-a). [Auction listing for a Visconti Camelot Ancient Ivory fountain pen]. Invaluable.
+    https://www.invaluable.com/auction-lot/visconti-camelot-ancient-ivory-in-oro-stilografic-118-c-c5a4905ab4
+Aste Bolaffi. (n.d.-b). [Photograph of a Visconti Camelot Ancient Ivory fountain pen]. Invaluable.
+    https://image.invaluable.com/housePhotos/Bolaffi/85/787885/H3855-L397244629.jpg
+Lotsearch. (n.d.). [Auction record for a Visconti Camelot Ancient White Ivory and 18K gold fountain pen, limited edition of 38].
+    https://www.lotsearch.net/lot/visconti-camelot-ancient-white-ivory-and-18k-gold-limited-edition-38-41165146
 Listing specimen: #7/38, based on the collection record and documented 38-piece edition. The photograph shows reference specimen #19/38; it does not establish the listing serial.
 
 Collection Nib Specifications

@@ -97,4 +97,4 @@ Photograph credits and pricing references are recorded in [PHOTO-SOURCES.txt](ma
 
 Browser-library versions and licence information are documented in [market/static/vendor/](market/static/vendor/README.txt).
 
-Country choices are based on the [United Nations M49 country and area list](https://unstats.un.org/unsd/methodology/M49/).
+United Nations Statistics Division. (n.d.). *Standard country or area codes for statistical use (M49).* Retrieved December 13, 2026, from [https://unstats.un.org/unsd/methodology/M49/](https://unstats.un.org/unsd/methodology/M49/)

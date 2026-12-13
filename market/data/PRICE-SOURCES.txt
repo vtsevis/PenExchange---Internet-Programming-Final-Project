@@ -6,7 +6,8 @@ These are listing-price comparisons, not appraisals of individual collection spe
 
 Currency Conversion
 ECB reference rates dated 11 December 2026: EUR1 = USD1.0820 = GBP0.83505 = CHF0.9297. Foreign comparison amounts are divided by the corresponding rate and rounded to the nearest whole euro; direct euro prices retain cents. Selected listing prices that differ from their converted comparisons are identified below. No inflation adjustment, shipping, additional import charges or buyer-specific tax adjustment is included.
-https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html
+European Central Bank. (n.d.). Euro foreign exchange reference rates. Retrieved December 12, 2026, from
+    https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html
 
 The listed specimens' condition and authenticity are not established by these price comparisons.
 
@@ -17,7 +18,8 @@ Basis: Older-generation new-retail asking price.
 Availability: In stock; Broad selected; Add to cart displayed.
 Reference Details: The Oversize model with a 23K palladium DreamTouch Broad nib matches the collection specification. This is older-generation new retail, not independently certified NOS or the individual specimen. Tax is included; shipping and EU import costs are additional.
 
-Source: https://writingculture.com/products/visconti-homo-sapiens-oversize-dark-age-fountain-pen
+Writing Culture. (n.d.-b). Visconti Homo Sapiens Oversize Dark Age fountain pen. Retrieved December 12, 2026, from
+    https://writingculture.com/products/visconti-homo-sapiens-oversize-dark-age-fountain-pen
 
 Visconti Black Ripple
 Listing Price: EUR1747.00
@@ -25,7 +27,8 @@ Source Amount: USD1890.79
 Basis: Active dealer asking price; condition unconfirmed.
 Availability: Active listing; Fine and Medium options; seller says ships from Greece in 3-5 business days.
 Reference Details: New, unused or NOS condition is unspecified. The LE199 Medium option has an 18K two-tone nib; the individual serial is unspecified, compared with collection #107/199. This is a provisional dealer asking-price comparison, not an exact NOS valuation. USD is the platform's displayed conversion; product and seller-profile amounts differ slightly. Separate tax treatment is unconfirmed.
-Source: https://gathermark.com/listings/QQ64RNJUVJM4THJM/visconti-black-ripple-limited-edition-fountain-pen
+Visconti Black Ripple limited edition fountain pen [Sale listing]. (n.d.). Gathermark. Retrieved December 12, 2026, from
+    https://gathermark.com/listings/QQ64RNJUVJM4THJM/visconti-black-ripple-limited-edition-fountain-pen
 
 Visconti Carbon Dream
 Listing Price: EUR2850.00
@@ -35,7 +38,8 @@ Basis: Archived, explicitly NOS asking price.
 Availability: Sold out; listing/sale date not supplied on page.
 Reference Details: Uninked NOS with box, inkwell and literature; the seller water-tested the filling system. LE993 with a 23K palladium Medium nib. Reference #130/993 has a two-tone nib; collection #14/993 has a one-tone nib. An exact one-tone NOS valuation is not established. The sold-out comparison is an advertised price, not a confirmed final sale; shipping and import tax are excluded.
 
-Source: https://antiquedigger.com/products/visconti-limited-edition-carbon-dream-fountain-pen-never-inked-w-box
+Antique Digger. (n.d.-b). Visconti limited edition Carbon Dream fountain pen: Never inked with box. Retrieved December 12, 2026, from
+    https://antiquedigger.com/products/visconti-limited-edition-carbon-dream-fountain-pen-never-inked-w-box
 
 Visconti Homo Sapiens Full Demo
 Listing Price: EUR1700.00
@@ -44,7 +48,8 @@ Basis: Manufacturer new-retail asking price.
 Availability: Buy Now offered; stock quantity and availability are unspecified.
 Reference Details: LE1088 Oversize with a 14K Skeleton Soft-touch nib, transparent resin, bronze/brass details and a double-reservoir Power Filler. The model generation matches; the individual serial is unspecified. This is new retail rather than aged NOS, with 22% Italian VAT included.
 
-Source: https://www.visconti.it/en/shop/1-luxury-pens/233-homo-sapiens-full-demo-fountain-pen.html
+Visconti. (n.d.). Homo Sapiens Full Demo fountain pen. Retrieved December 12, 2026, from
+    https://www.visconti.it/en/shop/1-luxury-pens/233-homo-sapiens-full-demo-fountain-pen.html
 
 Visconti Nebula Orion
 Listing Price: EUR1600.00
@@ -53,7 +58,8 @@ Basis: New-retail asking price.
 Availability: In Stock with Add to Cart; large 18K gold nib selection.
 Reference Details: The LE388 Orion model has 18K nib options including Medium. The serial is unconfirmed, compared with collection #51/388; stock for the specific Medium option is also unconfirmed. This is a new-retail reference rather than aged NOS. Price: EUR1600 including tax; EUR1322.31 excluding tax.
 
-Source: https://appelboom.com/visconti-homo-sapiens-nebula-orion-le-fountain-pen/
+Appelboom. (n.d.-b). Visconti Homo Sapiens Nebula Orion LE fountain pen. Retrieved December 12, 2026, from
+    https://appelboom.com/visconti-homo-sapiens-nebula-orion-le-fountain-pen/
 
 Pelikan M1000 Raden Black Infinity
 Listing Price: EUR2950.00
@@ -62,7 +68,8 @@ Basis: Archived new-retail asking price, tax inclusive; not an in-stock NOS offe
 Availability: Stock: Sold
 Reference Details: Retail product listing; no explicit NOS wording. Exact 18K Medium LE400 model. Exact model and nib match; current available NOS stock not established.
 
-Source: https://appelboom.com/pelikan-souveran-m1000-raden-black-infinity-le-fountain-pen/
+Appelboom. (n.d.-a). Pelikan Souverän M1000 Raden Black Infinity LE fountain pen. Retrieved December 12, 2026, from
+    https://appelboom.com/pelikan-souveran-m1000-raden-black-infinity-le-fountain-pen/
 
 OMAS Doctor’s Pen Burgundy
 Listing Price: EUR2940.00
@@ -70,7 +77,8 @@ Source Amount: GBP2455.00
 Basis: Sold-out prototype comparison; no exact-edition priced NOS listing is established.
 Availability: Sold out.
 Reference Details: Unused or NOS condition is unspecified. Burgundy resin and silver match, but the reference is a unique prototype with a Fine nib rather than the numbered LE100 Medium specimen. This is a close comparison, not an exact-edition valuation.
-Source: https://www.stjohnspens.com/shop-pens/omas-burgundy-sterling-silver-limited-edition-doctors-fountain-pen-prototype
+St. John's Pens. (n.d.-a). OMAS burgundy sterling silver limited edition doctor's fountain pen prototype. Retrieved December 12, 2026, from
+    https://www.stjohnspens.com/shop-pens/omas-burgundy-sterling-silver-limited-edition-doctors-fountain-pen-prototype
 
 Delta Papillon Red Celluloid
 Listing Price: EUR2311.00
@@ -79,7 +87,8 @@ Basis: Advertised new asking price, or best offer.
 Availability: eBay displays Buy It Now; seller's own collection page shows sold out for this model, so availability is not independently confirmed.
 Reference Details: Marketplace condition is New. The Ruby Red celluloid LE100 and 18K nib match, but reference #11/100 is Medium and collection #36/100 is Broad. No additional Broad-nib premium is included.
 
-Source: https://www.ebay.com/itm/233343461927
+[Sale listing for a Delta Papillon Ruby Red celluloid fountain pen]. (n.d.). eBay. Retrieved December 12, 2026, from
+    https://www.ebay.com/itm/233343461927
 
 Aurora 88 Magenta Ebonite
 Listing Price: EUR887.99
@@ -88,7 +97,8 @@ Basis: Archived new-retail asking price including VAT; retailer also displays EU
 Availability: No stock (contact us), shown on retailer's brand/category listings.
 Reference Details: Retail new product listing, exact marbled Magenta ebonite LE288 with 18K nib; Broad explicitly selectable at no surcharge. Exact edition, material and Broad option; this is a retail reference, not presently confirmed available NOS stock.
 
-Source: https://www.pwakkerman.com/en/aurora-88-ebonite-magenta-fountain-pen-%28c%29888-cep/info
+P. W. Akkerman. (n.d.). Aurora 88 Ebonite Magenta fountain pen. Retrieved December 12, 2026, from
+    https://www.pwakkerman.com/en/aurora-88-ebonite-magenta-fountain-pen-%28c%29888-cep/info
 
 Pilot Custom 823 Amber
 Listing Price: EUR320.00
@@ -97,7 +107,8 @@ Basis: New-retail asking price for the Amber Signature variant, tax included.
 Availability: Signature variant listed as available; stated lead time 10-15 business days.
 Reference Details: A current-production new pen rather than discontinued NOS. Additional nib grinding and Tune & Smooth services are excluded; tax is included.
 
-Source: https://landsiedel-fw.com/en/products/pilot-custom-823-braun
+Landsiedel. (n.d.). Pilot Custom 823 Braun. Retrieved December 12, 2026, from
+    https://landsiedel-fw.com/en/products/pilot-custom-823-braun
 
 Pilot Vanishing Point Raden
 Listing Price: EUR699.00
@@ -106,7 +117,8 @@ Basis: Displayed new-retail price for exact Water Surface model; Fine option exi
 Availability: All variants out of stock; new condition and a Fine option are recorded.
 Reference Details: A new-retail benchmark, not an available NOS offer. No scarcity premium is included. Product data identifies Italian VAT at 22%; the displayed price is EUR699.
 
-Source: https://www.stiloestile.com/en/fountain-pens/pilot-capless-fountain-pen-raden-water-surface
+Stilo & Stile. (n.d.-a). Pilot Capless fountain pen: Raden Water Surface. Retrieved December 12, 2026, from
+    https://www.stiloestile.com/en/fountain-pens/pilot-capless-fountain-pen-raden-water-surface
 
 Montblanc Meisterstück 149
 Listing Price: EUR700.00
@@ -115,7 +127,8 @@ Source Amount: USD500.00
 Basis: Historical catalog comparison; a current exact 1990s Double Broad NOS valuation is not established.
 Availability: Archived catalog, not a current offer.
 Reference Details: Catalog item 153 is a 1991 14K Broad; item 156 is a 1996 18K Broad, also priced at USD500. Neither establishes the collection's Double Broad configuration or a current exact NOS valuation.
-Source: https://gopens.com/PDF/Catalog69.pdf#page=17
+GoPens. (n.d.). Catalog 69.
+    https://gopens.com/PDF/Catalog69.pdf#page=17
 
 Waterman Ideal 56
 Listing Price: EUR1800.00
@@ -125,7 +138,8 @@ Basis: Historical dealer NOS asking price for a close Waterman56 Red Ripple comp
 Availability: June 2017 archived catalog; current availability is unconfirmed.
 Reference Details: A 1925 model 56 Red Ripple with gold-filled trim and a Fine semi-flexible nib. The description does not establish the collection's clipless, no-cap-band configuration. The catalog states that pens are restored unless specified.
 
-Source: https://gopens.com/PDF/Catalog83.pdf#page=26
+GoPens. (2017, June). Catalog 83.
+    https://gopens.com/PDF/Catalog83.pdf#page=26
 
 Parker / Classic Pens CP5 Modern Fishnet
 Listing Price: EUR2000.00
@@ -135,7 +149,8 @@ Basis: Historical reported sale of Medium NOS example #278/1888 on 23 August 202
 Availability: The archive reports an eBay sale on 23 August 2024 after 26 bids; this is not a current offer.
 Reference Details: Same edition and Medium nib, different individual serial number from collection #344/1888.
 
-Source: https://fountainpen.collectionhero.com/view_item.php?id=80641
+Collection Hero. (n.d.). [Archived sale record for a Parker/Classic Pens CP5 Modern Fishnet fountain pen].
+    https://fountainpen.collectionhero.com/view_item.php?id=80641
 
 Sailor King of Pen Kin No Kaze
 Listing Price: EUR2196.00
@@ -144,7 +159,8 @@ Basis: New-retail asking price for the Broad variant.
 Availability: Broad variant ST-KOPKNK-B: one unit recorded, marked Last items in stock.
 Reference Details: The edition and nib match; the individual serial and ebonite pattern differ from collection #54/88. This is a current-release retail reference rather than aged stock. Product data includes Italian VAT at 22%; destination tax may differ.
 
-Source: https://www.stiloestile.com/en/fountain-pens/special-limited-edition/sailor-king-of-pen-ebanite-fountain-pen-ripple-kin-no-kaze-limited-edition?group[26]=175
+Stilo & Stile. (n.d.-b). Sailor King of Pen ebonite fountain pen: Ripple Kin no Kaze limited edition. Retrieved December 12, 2026, from
+    https://www.stiloestile.com/en/fountain-pens/special-limited-edition/sailor-king-of-pen-ebanite-fountain-pen-ripple-kin-no-kaze-limited-edition?group[26]=175
 
 Visconti Divina Proporzione Silver
 Listing Price: EUR3054.00
@@ -153,7 +169,8 @@ Basis: Advertised new boxed dealer asking price.
 Availability: Add to Cart offered; no sold-out status recorded.
 Reference Details: The dealer describes a new, boxed pen. Burlwood celluloid and sterling-silver trim match the listed version; black-resin Divina and solid-gold LE618 are different editions. Nib width and exact serial are unspecified, and the dealer uses a 25th Anniversary label. No Broad-nib premium is included.
 
-Source: https://www.stjohnspens.com/shop-pens/visconti-divine-proportions-25th-anniversary-limited-edition-fountain
+St. John's Pens. (n.d.-b). Visconti Divine Proportions 25th Anniversary limited edition fountain pen. Retrieved December 12, 2026, from
+    https://www.stjohnspens.com/shop-pens/visconti-divine-proportions-25th-anniversary-limited-edition-fountain
 
 Lamy 2000
 Listing Price: EUR270.00
@@ -162,7 +179,8 @@ Basis: Current official new-retail price, black model, tax included.
 Availability: Available at the reference date.
 Reference Details: The collection listing specifies Medium. The recorded price reference does not identify a matching nib selection. This is current-production new retail, not explicitly aged NOS.
 
-Source: https://www.lamy.com/en-nl/p/lamy-2000-fountain-pen/54912761233752
+LAMY. (n.d.-a). LAMY 2000 fountain pen. Retrieved December 12, 2026, from
+    https://www.lamy.com/en-nl/p/lamy-2000-fountain-pen/54912761233752
 
 Waterman Carène
 Listing Price: EUR289.43
@@ -171,7 +189,8 @@ Basis: Current new-retail offer for Black Sea Chrome, displayed price rather tha
 Availability: Available to order at the reference date.
 Reference Details: Reference S0293960 is Medium, matching the collection listing's nib grade. The photograph matches the black/silver trim. This is new retail rather than aged NOS.
 
-Source: https://www.theonlinepencompany.com/eu/waterman-carene-fountain-pen-black-sea-chrome-trim
+The Online Pen Company. (n.d.-a). Waterman Carène fountain pen: Black Sea chrome trim. Retrieved December 12, 2026, from
+    https://www.theonlinepencompany.com/eu/waterman-carene-fountain-pen-black-sea-chrome-trim
 
 Lamy Safari
 Listing Price: EUR22.90
@@ -180,7 +199,8 @@ Basis: Current official new-retail price, black model, tax included.
 Availability: Available at the reference date.
 Reference Details: The source selector was LH, while the collection listing specifies Medium. This is a current-retail comparison with a different nib selection, not an aged NOS offer.
 
-Source: https://www.lamy.com/en-de/p/lamy-safari-fountain-pen/54912095813976
+LAMY. (n.d.-b). LAMY Safari fountain pen. Retrieved December 12, 2026, from
+    https://www.lamy.com/en-de/p/lamy-safari-fountain-pen/54912095813976
 
 Visconti Kamelot Ivory LE
 Listing Price: EUR13863.00
@@ -188,4 +208,5 @@ Source Amount: USD15000.00
 Basis: Historical original retail/MSRP comparison; a current exact NOS market value is not established.
 Availability: Historical auction archive, lot 1437Y, 18 December 2013.
 Reference Details: Unused or NOS condition is unspecified. The reference is a 2002 Ancient White Ivory pen with an 18K gold overlay, LE38, Medium nib and serial #04/38; the collection specimen is #7/38. Black/silver LE999 and red/gold LE199 are materially different editions. The amount is historical original retail/MSRP, not a current NOS price.
-Source: https://www.lotsearch.net/index.php/lot/visconti-camelot-ancient-white-ivory-and-18k-gold-limited-edition-38-41165146?order=DESC&orderBy=lot-title&page=1&perPage=80&view=table
+Lotsearch. (n.d.). [Auction record for a Visconti Camelot Ancient White Ivory and 18K gold fountain pen, limited edition of 38].
+    https://www.lotsearch.net/index.php/lot/visconti-camelot-ancient-white-ivory-and-18k-gold-limited-edition-38-41165146?order=DESC&orderBy=lot-title&page=1&perPage=80&view=table

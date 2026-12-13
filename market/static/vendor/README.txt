@@ -26,3 +26,15 @@ Bootstrap Icons, Cart3 and Person Circle:
   https://icons.getbootstrap.com/icons/person-circle/
   https://github.com/twbs/icons/blob/main/LICENSE
   See BOOTSTRAP-ICONS-LICENSE.txt. No icon font or additional package is loaded.
+
+References (APA 7)
+
+The Bootstrap Authors. (n.d.-a). Bootstrap (Version 5.3.8) [Computer software]. https://getbootstrap.com/
+
+The Bootstrap Authors. (n.d.-b). Bootstrap Icons [Computer software]. https://icons.getbootstrap.com/
+
+Chart.js Contributors. (n.d.). Chart.js (Version 4.5.1) [Computer software]. https://www.chartjs.org/
+
+Kurkela, J. (n.d.). @kurkle/color (Version 0.3.4) [Computer software]. https://github.com/kurkle/color#readme
+
+Zivolo, F. (n.d.). Popper [Computer software]. https://github.com/floating-ui/floating-ui/tree/v2.x
